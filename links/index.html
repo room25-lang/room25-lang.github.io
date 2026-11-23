@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Room_25 | どぱたん＋ リンク集</title>
-<meta name="description" content="英単語アプリ「どぱたん＋」と開発者 Room_25 の公式リンク集">
+<title>Room_25 | どぱたんpro・どぱたん＋ リンク集</title>
+<meta name="description" content="相棒と学ぶ英語アプリ「どぱたんpro」（体験版を公開中）と、英単語アプリ「どぱたん＋」の開発者 Room_25 の公式リンク集">
 <meta name="theme-color" content="#efeee9">
-<meta property="og:title" content="Room_25 | どぱたん＋ リンク集">
+<meta property="og:title" content="Room_25 | どぱたんpro・どぱたん＋ リンク集">
 <meta property="og:image" content="https://room25-lang.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icons/icon-192.png">
@@ -30,6 +30,9 @@ main{max-width:440px;margin:0 auto;padding:36px 20px 44px}
 .app b{font:400 22px/1.1 "Dela Gothic One",sans-serif;display:block}
 .app span{font-size:12px;color:var(--sub)}
 .app .go{margin-left:auto;background:var(--acc);border:2px solid var(--ink);font:400 13px/1 "Dela Gothic One",sans-serif;padding:10px 12px;border-radius:4px;white-space:nowrap}
+.app.pro{background:var(--ink);color:#f4f4f2;box-shadow:4px 4px 0 var(--acc)}
+.app.pro span{color:#a9b0b8}.app.pro .go{color:var(--ink)}
+.app b em{font-style:normal;font:700 11px/1 "Hiragino Sans","Noto Sans JP",sans-serif;background:#ff5a1f;color:#000;padding:3px 6px;vertical-align:middle;margin-left:4px;white-space:nowrap;display:inline-block}
 .soon{margin-top:8px;font-size:12px;color:var(--sub);text-align:right}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .tiles a{aspect-ratio:1/0.78;display:flex;flex-direction:column;justify-content:space-between;padding:14px;background:#fff;border:2px solid var(--ink);border-radius:6px;color:var(--ink);text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .1s,box-shadow .1s,background .1s}
@@ -41,19 +44,22 @@ main{max-width:440px;margin:0 auto;padding:36px 20px 44px}
 footer{margin-top:34px;color:var(--sub);font-size:11px;line-height:1.8;text-align:center}
 </style></head><body>
 <main>
- <div class="plate"><small>DOOR No.</small><b>Room<span>_</span>25</b><p>英単語アプリ「どぱたん＋」をつくっている部屋。</p></div>
+ <div class="plate"><small>DOOR No.</small><b>Room<span>_</span>25</b><p>相棒と学ぶ英語アプリ「どぱたんpro」と、英単語アプリ「どぱたん＋」をつくっている部屋。</p></div>
  <div class="knock">— PLAY</div>
- <a class="app" id="app" href="#"><img src="../icons/icon-192.png" alt=""><div><b>どぱたん＋</b><span>ガチャとキャラで覚える英単語<br>5051語・無料</span></div><span class="go">遊ぶ</span></a>
+ <a class="app pro" id="pro" href="#"><img src="../icons/pro-192.png" alt=""><div><b>どぱたんpro <em>体験版</em></b><span>相棒と学ぶ 単語・文法・読解<br>声つき・動く立ち絵／無料</span></div><span class="go">遊ぶ</span></a>
+ <div class="soon">体験版は相棒4人・各科目の一部。製品版（Android）は準備中</div>
+ <a class="app" id="app" href="#" style="margin-top:14px"><img src="../icons/icon-192.png" alt=""><div><b>どぱたん＋</b><span>ガチャとキャラで覚える英単語<br>5051語・無料</span></div><span class="go">遊ぶ</span></a>
  <div class="soon">Google Play 版は近日公開</div>
  <div class="knock">— LOG</div>
  <a class="app" href="../devlog/"><div><b>開発ログ</b><span>試したこと・わかったことの記録</span></div><span class="go">読む</span></a>
  <a class="app" href="https://note.com/chic_alpaca3999" target="_blank" rel="noopener"><div><b>note</b><span>開発のこと、手書きの記録</span></div><span class="go">読む</span></a>
  <div class="knock">— FOLLOW</div>
  <div class="tiles" id="tiles"></div>
- <footer>© Room_25<br>キャラクター立ち絵：わたおきば ／ 音声：VOICEVOX</footer>
+ <footer>© Room_25<br>どぱたんpro　立ち絵：LiL様（立ち絵素材SHOP）をもとに作成 ／ 声：Irodori-TTS（AI の合成音声）<br>どぱたん＋　キャラクター立ち絵：わたおきば ／ 音声：VOICEVOX</footer>
 </main>
 <script>
 /* ===== リンク設定：ここだけ書き換えればOK ===== */
+const PRO = "https://dopatan-pro.pages.dev/";          // どぱたんpro の体験版（2026-11-23 公開）
 const APP = "https://room25-lang.github.io/?ref=links";
 const LINKS = [
  {pf:"X",         h:"@room_25_dev",   what:"開発ログ・お知らせ", url:"https://x.com/room_25_dev"},
@@ -63,6 +69,7 @@ const LINKS = [
  {pf:"Discord",   h:"",               what:"コミュニティ",        url:"https://discord.gg/sVujPMhCR", hide:true},
 ];
 /* ============================================== */
+document.getElementById("pro").href = PRO;
 document.getElementById("app").href = APP;
 document.getElementById("tiles").innerHTML = LINKS.filter(l=>!l.hide).map((l,i)=>
  `<a href="${l.url}" target="_blank" rel="noopener"><span class="no">25-0${i+1}</span><b>${l.pf}</b><span class="h">${l.h}</span></a>`).join("");
