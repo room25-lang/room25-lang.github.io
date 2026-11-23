@@ -17,6 +17,8 @@ self.addEventListener("fetch",function(e){
   if(u.pathname.indexOf("/gck2026/")===0||u.pathname==="/gck2026")return;
   /* 紹介ページ（/lp/）には関わらない（古いデザインが残らないように） */
   if(u.pathname.indexOf("/lp/")===0||u.pathname==="/lp")return;
+  /* どぱたんpro のページ（/dpro/：プライバシーポリシーなど）には関わらない（2026-11-23） */
+  if(u.pathname.indexOf("/dpro/")===0||u.pathname==="/dpro")return;
   if(/news\.json$/.test(u.pathname)){e.respondWith(fetch(u.href,{cache:"no-store"}).catch(function(){return new Response("{\"news\":[]}",{headers:{"Content-Type":"application/json"}})}));return}
   var page=r.mode==="navigate"||/\/(index\.html)?$/.test(u.pathname);
   if(page){
