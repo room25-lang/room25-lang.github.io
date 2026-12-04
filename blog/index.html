@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Room_25 | 記事の目次</title>
+<meta name="description" content="Room_25 が note・Zenn に書いた記事の目次。Claude で個人開発した記録と、VRChat 用アバターの世代別ノウハウ。">
+<meta name="theme-color" content="#efeee9">
+<meta property="og:title" content="Room_25 | 記事の目次">
+<meta property="og:description" content="note・Zenn に書いた記事の目次。">
+<meta property="og:image" content="https://room25-lang.github.io/devlog/og.png">
+<meta name="twitter:image" content="https://room25-lang.github.io/devlog/og.png">
+<meta property="og:url" content="https://room25-lang.github.io/blog/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#efeee9;--ink:#0b0c0e;--sub:#6b6f75;--acc:#d4ff00}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+ background-image:linear-gradient(rgba(0,0,0,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.04) 1px,transparent 1px);background-size:24px 24px}
+main{max-width:480px;margin:0 auto;padding:36px 20px 44px}
+.plate{background:var(--ink);color:#f4f4f2;border-radius:6px;padding:22px 22px 18px;position:relative;box-shadow:6px 6px 0 var(--acc)}
+.plate::before,.plate::after{content:"";position:absolute;top:12px;width:7px;height:7px;border-radius:50%;background:#3a3e44}
+.plate::before{left:12px}.plate::after{right:12px}
+.plate small{font:700 10px/1 ui-monospace,Menlo,monospace;letter-spacing:.3em;color:#8a9098}
+.plate b{display:block;font:400 46px/1 "Dela Gothic One",sans-serif;margin:10px 0 8px;letter-spacing:.02em}
+.plate b span{color:var(--acc)}
+.plate p{font-size:12.5px;color:#a9b0b8}
+.knock{margin:30px 0 10px;font:700 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.2em;color:var(--sub)}
+/* 記事 */
+.post{display:block;background:#fff;border:2px solid var(--ink);border-radius:6px;padding:14px 16px;text-decoration:none;color:var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .1s,box-shadow .1s,background .1s;margin-bottom:12px}
+.post:hover{background:var(--acc)}
+.post:active{transform:translate(4px,4px);box-shadow:none}
+.meta{font:700 11px/1.2 ui-monospace,Menlo,monospace;color:var(--sub);display:flex;justify-content:space-between;gap:8px}
+.tag{padding:3px 6px;border-radius:3px;white-space:nowrap;font:700 10.5px/1 ui-monospace,Menlo,monospace}
+.tag.p{background:var(--ink);color:var(--acc)}
+.tag.n{background:var(--acc);color:var(--ink);border:1px solid var(--ink)}
+.post b{display:block;font:400 19px/1.3 "Dela Gothic One",sans-serif;margin:8px 0 4px}
+.post .d{font-size:12.5px;color:var(--sub)}
+.post:hover .d{color:var(--ink)}
+.post .read{display:inline-block;margin-top:8px;font:400 12px/1 "Dela Gothic One",sans-serif;background:var(--acc);border:2px solid var(--ink);padding:6px 9px;border-radius:3px}
+.post:hover .read{background:#fff}
+/* 切り替え */
+.tabs{display:flex;gap:6px;margin-bottom:12px}
+.tabs button{flex:1;font:400 13px/1 "Dela Gothic One",sans-serif;padding:10px 4px;border:2px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--ink);color:var(--acc)}
+/* 年表 */
+.tl{list-style:none;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--ink)}
+.tl li{position:relative;padding:0 0 16px 28px}
+.tl li::before{content:"";position:absolute;left:1px;top:5px;width:10px;height:10px;border:2px solid var(--ink);background:#fff;border-radius:50%}
+.tl li.big::before{background:var(--acc)}
+.tl .when{font:700 11px/1.2 ui-monospace,Menlo,monospace;color:var(--sub);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tl h3{font:400 15.5px/1.35 "Dela Gothic One",sans-serif;margin:5px 0 3px}
+.tl p{font-size:13px;color:#33373c;line-height:1.65}
+.tl a{color:var(--ink);font-weight:700}
+.hide{display:none!important}
+.back{display:block;text-align:center;margin-top:18px;font:700 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.15em;color:var(--sub);text-decoration:none}
+footer{margin-top:30px;color:var(--sub);font-size:11px;line-height:1.8;text-align:center}
+</style></head><body>
+<main>
+ <div class="plate"><small>ROOM_25 ／ BLOG</small><b>記事の<span>目次</span></b><p>note と Zenn に書いた記事をまとめた場所。新しいものが上です。</p></div>
+
+ <div class="knock">— CLAUDEで個人開発（連載）</div>
+ <div id="series"></div>
+
+ <div class="knock">— VRCHAT用アバター 世代別ノウハウ</div>
+ <div id="avatar"></div>
+
+ <a class="back" href="../devlog/">← 開発ログ</a>
+ <a class="back" href="../links/">← Room_25 リンク集</a>
+ <footer>© Room_25<br>記事は開発の記録をもとに AI（Claude）が書いています</footer>
+</main>
+<script>
+/* ===== ここだけ書き換えればOK（新しいものを上に） ===== */
+const N = "https://note.com/chic_alpaca3999/n/";
+const SERIES = [
+ {no:"02", date:"2026.12.01", site:"Zenn", title:"CLAUDE.md に書くだけでは守られなかったので、Claude Code のフックで見張らせた",
+  desc:"守らせたい決まりのうち、機械で判定できるものを SessionStart と Stop のフックに移した記録。", url:"https://zenn.dev/room_25/articles/claude-code-rules-hooks"},
+ {no:"01", date:"2026.11.28", site:"note", title:"AIにほぼ全部任せて、英単語アプリを2つ作った",
+  desc:"どぱたん＋とどぱたんpro。作者は決める・聴いて選ぶ・ログインするだけ、の3週間。", url:N+"nf78b7ab1b660"},
+];
+const AVATAR = [
+ {no:"07", date:"2026.12.01", title:"第7世代：手本を1枚に決めて部品ごとに採用", url:N+"nbb3601296560"},
+ {no:"06", date:"2026.12.01", title:"第6世代：部品ごとに分けて2時間半で組む", url:N+"n56c7f87a3d99"},
+ {no:"05", date:"2026.12.01", title:"第5世代：顔は伸び、髪と服は止まった", url:N+"nac45abe69810"},
+ {no:"04", date:"2026.12.01", title:"第4世代：デザインは足さずに引く", url:N+"n6ad1f27e4ff0"},
+ {no:"03", date:"2026.12.01", title:"第3世代：人気作に寄せたら個性が消えた", url:N+"n694099da62fd"},
+ {no:"02", date:"2026.12.01", title:"第2世代：目の向きの値0で常に白目に", url:N+"n8b4749ad8806"},
+ {no:"01", date:"2026.12.01", title:"第1世代：VRoidとTripoで一通り上げるまで", url:N+"n536232c05531"},
+];
+/* ======================================================= */
+const card = (l, tag, utm) => `<a class="post" href="${l.url}?utm_source=site&utm_medium=blog&utm_campaign=${utm}" target="_blank" rel="noopener"><span class="meta"><span>No.${l.no} ／ ${l.date}</span><span class="tag ${tag==="Zenn"?"p":"n"}">${tag}</span></span><b>${l.title}</b>${l.desc?`<span class="d">${l.desc}</span><br>`:""}<span class="read">読む →</span></a>`;
+document.getElementById("series").innerHTML = SERIES.map(l=>card(l, l.site, "claude_dev")).join("");
+document.getElementById("avatar").innerHTML = AVATAR.map(l=>card(l, "note", "rei_avatar")).join("");
+</script>
+<script data-goatcounter="https://room25.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
